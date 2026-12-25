@@ -40,3 +40,8 @@ This study used a small convenience sample of 34 respondents. The findings are d
 
 ## Project Status
 SQL analysis and Google Sheets dashboard completed. Further documentation and visualisation work are in progress.areness using SQL and Google Sheets.
+## Project Files
+
+- [SQL Analysis](GTN_Ovarian_Cancer_SQL_Analysis.sql)
+- [Survey Dataset](Survey_Responses.xlsx)
+- [Dashboard PDF](YOUR_DASHBOARD_PDF_FILENAME.pdf)
